@@ -14,9 +14,10 @@
 
 ## 🧠 About Me
 
-- 🎓 Computer Engineering student at **Beirut Arab University** — **4.0 GPA, ranked #1** in my cohort
+- 🎓 Computer Engineering student at **Beirut Arab University** — **4.0 GPA, ranked #1** in the Engineering Department
 - 🔐 Currently an **AI & Cryptography Engineering Intern** at **EFREI – Paris Panthéon-Assas Université**, building a privacy-preserving federated learning system for clinical pain detection
 - 🚩 Ranked **Top 5% worldwide** on TryHackMe, **Top 3 in Lebanon** on the monthly leaderboard
+- ☁️ Currently learning: **AWS Cloud Practitioner**
 - 🌐 IEEE International Member · BAU Undergraduate Student Representative
 - 🗣️ Trilingual: Arabic (native), English, Portuguese
 - 🎯 Building toward: **SOC → Cloud Security → AI Security Engineering**
@@ -28,6 +29,8 @@
 Right now I'm engineering a **privacy-preserving federated learning system** — training a pain-detection model across simulated hospital nodes without any raw patient data ever leaving its source. The stack: differential privacy, AES-256-GCM/RSA-4096 encryption, and **3-of-5 threshold CKKS homomorphic aggregation** so the server never sees an individual hospital's update. I validate the privacy guarantees by attacking my own system with membership inference and gradient inversion attacks — proving privacy empirically, not just assuming it.
 
 Currently extending it to **multimodal pain detection**, fusing facial expression, voice, and head pose signals.
+
+> 🔒 *Note: the code for this project is private (EFREI internship deliverable) and can't be shared publicly — happy to walk through the architecture in conversation.*
 
 ---
 
@@ -62,6 +65,10 @@ Currently extending it to **multimodal pain detection**, fusing facial expressio
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
+**Currently Learning**
+
+![AWS](https://img.shields.io/badge/AWS%20Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+
 ---
 
 ## 📌 Featured Projects
@@ -76,25 +83,14 @@ Currently extending it to **multimodal pain detection**, fusing facial expressio
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Fawzi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=FawziCodes&show_icons=true&count_private=true&theme=tokyonight&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=E2E8F0&border_color=00E5FF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FawziCodes&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00E5FF&text_color=E2E8F0&border_color=00E5FF)
-
-</div>
-
----
-
 ## 📜 Certifications
 
-`Johns Hopkins University` — Securing AI and Advanced Topics · Introduction to AI for Cybersecurity
-`LearnQuest` — Advanced Threat Hunting and Incident Response
-`IBM` — Cybersecurity Compliance Framework, Standards & Regulations
-`Vanderbilt University` — Generative AI Cybersecurity & Privacy for Leaders
-`Google` — Google IT Support
+- **Securing AI and Advanced Topics** — Johns Hopkins University (Aug 2025)
+- **Introduction to AI for Cybersecurity** — Johns Hopkins University (Jul 2025)
+- **Advanced Threat Hunting and Incident Response** — LearnQuest (Aug 2025)
+- **Cybersecurity Compliance Framework, Standards & Regulations** — IBM (Aug 2025)
+- **Generative AI Cybersecurity & Privacy for Leaders: A Primer** — Vanderbilt University (Jun 2025)
+- **Google IT Support** — Google (Mar 2025)
 
 ---
 
