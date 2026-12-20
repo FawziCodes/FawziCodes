@@ -15,9 +15,9 @@
 ## 🧠 About Me
 
 - 🎓 Computer Engineering student at **Beirut Arab University** — **4.0 GPA, ranked #1** in the Engineering Department
-- 🔐 Currently an **AI & Cryptography Engineering Intern** at **EFREI – Paris Panthéon-Assas Université**, building a privacy-preserving federated learning system for clinical pain detection
-- 🚩 Ranked **Top 5% worldwide** on TryHackMe, **Top 3 in Lebanon** on the monthly leaderboard
-- ☁️ Currently learning: **AWS Cloud Practitioner**
+- 🔐 Former **AI & Cryptography Engineering Intern** at **EFREI – Paris Panthéon-Assas Université**, building a privacy-preserving federated learning system for clinical pain detection
+- 🚩 Ranked **Top 3% worldwide** on TryHackMe, **Top 3 in Lebanon** on the monthly leaderboard
+- ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
 - 🌐 IEEE International Member · BAU Undergraduate Student Representative
 - 🗣️ Trilingual: Arabic (native), English, Portuguese
 - 🎯 Building toward: **SOC → Cloud Security → AI Security Engineering**
@@ -42,6 +42,13 @@ Currently extending it to **multimodal pain detection**, fusing facial expressio
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-informational?style=flat-square)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-informational?style=flat-square)
+
+**Cloud & DevSecOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![gitleaks](https://img.shields.io/badge/gitleaks-informational?style=flat-square)
 
 **AI & Machine Learning**
 
@@ -65,26 +72,24 @@ Currently extending it to **multimodal pain detection**, fusing facial expressio
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Currently Learning**
-
-![AWS](https://img.shields.io/badge/AWS%20Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-
 ---
 
 ## 📌 Featured Projects
 
 | Project | Description |
 |---|---|
-| 🔐 **Federated Learning Privacy System** | Privacy-preserving FL pipeline for clinical audio classification — DP, AES-256-GCM/RSA-4096, 3-of-5 threshold CKKS aggregation, adversarially validated. 0.87 AUC. |
-| 🎣 **PhishGuard AI** | Phishing URL detector, 235K+ URLs, 97% accuracy, deployed on Flask/Render.com |
-| 📡 **SFTP-Lite** | Custom encrypted file transfer built from raw TCP sockets — TLS 1.2+, X.509 mutual auth |
-| 👓 **Smart Glass for the Visually Impaired** | Real-time YOLOv8 object detection on Raspberry Pi 4 for assistive tech |
-| 🎫 **IT Helpdesk & Ticketing System** | Full-stack support platform — React/Node/MySQL, RBAC, SLA enforcement, 15-table 3NF schema |
+| ☁️ **[AWS Attack → Detect → Auto-Remediate](https://github.com/FawziCodes/aws-adr-lab)** | Automated cloud-security pipeline (Terraform/OpenTofu) that detonates real attacks (Stratus Red Team), detects, and auto-remediates. Fast path remediated in **2–5 s** vs. **~15 min** for GuardDuty; Lambda playbooks under least-privilege, deny-first IAM. |
+| 🔐 **Federated Learning Privacy System** 🔒 | Privacy-preserving multimodal FL for clinical pain recognition — local DP, AES-256-GCM/RSA-4096, 3-of-5 threshold CKKS aggregation, post-quantum hardened. **0.767 balanced accuracy on held-out subjects** (per-modality AUC 0.70/0.75/0.64); membership inference at chance. *(code private — EFREI deliverable)* |
+| 🎣 **[PhishGuard AI](https://github.com/FawziCodes/phishguard-ai)** | Phishing URL detector, 235K+ URLs, 97% accuracy, deployed on Flask/Render.com |
+| 📡 **[SFTP-Lite](https://github.com/FawziCodes/sftp-lite)** | Custom encrypted file transfer built from raw TCP sockets — TLS 1.2+, X.509 mutual auth |
+| 👓 **[Smart Glass for the Visually Impaired](https://github.com/Cynthiaiissa/smart-glasses-assistive-system)** | Real-time YOLOv8 object detection on Raspberry Pi 4 for assistive tech |
+| 🎫 **[IT Helpdesk & Ticketing System](https://github.com/FawziCodes/it-helpdesk-system)** | Full-stack support platform — React/Node/MySQL, RBAC, SLA enforcement, 15-table 3NF schema |
 
 ---
 
 ## 📜 Certifications
 
+- **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (2026)
 - **Securing AI and Advanced Topics** — Johns Hopkins University (Aug 2025)
 - **Introduction to AI for Cybersecurity** — Johns Hopkins University (Jul 2025)
 - **Advanced Threat Hunting and Incident Response** — LearnQuest (Aug 2025)
