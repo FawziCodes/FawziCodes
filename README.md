@@ -26,7 +26,7 @@
 
 ## 🔬 What I'm Working On
 
-Right now I'm engineering a **privacy-preserving federated learning system** — training a pain-detection model across simulated hospital nodes without any raw patient data ever leaving its source. The stack: differential privacy, AES-256-GCM/RSA-4096 encryption, and **3-of-5 threshold CKKS homomorphic aggregation** so the server never sees an individual hospital's update. I validate the privacy guarantees by attacking my own system with membership inference and gradient inversion attacks — proving privacy empirically, not just assuming it.
+Right now I'm engineering a **privacy-preserving federated learning system** — training a pain-detection model across simulated hospital nodes without any raw patient data ever leaving its source. The stack: differential privacy, AES-256-GCM/RSA-4096 encryption, and **3-of-5 threshold CKKS homomorphic aggregation** so the server never sees an individual hospital's update. I validate the privacy guarantees by attacking my own system with membership inference and gradient inversion attacks — testing privacy empirically, not just assuming it.
 
 Currently extending it to **multimodal pain detection**, fusing facial expression, voice, and head pose signals.
 
@@ -79,7 +79,7 @@ Currently extending it to **multimodal pain detection**, fusing facial expressio
 | Project | Description |
 |---|---|
 | ☁️ **[AWS Attack → Detect → Auto-Remediate](https://github.com/FawziCodes/aws-adr-lab)** | Automated cloud-security pipeline (Terraform/OpenTofu) that detonates real attacks (Stratus Red Team), detects, and auto-remediates. Fast path remediated in **2–5 s** vs. **~15 min** for GuardDuty; Lambda playbooks under least-privilege, deny-first IAM. |
-| 🔐 **Federated Learning Privacy System** 🔒 | Privacy-preserving multimodal FL for clinical pain recognition — local DP, AES-256-GCM/RSA-4096, 3-of-5 threshold CKKS aggregation, post-quantum hardened. **0.767 balanced accuracy on held-out subjects** (per-modality AUC 0.70/0.75/0.64); membership inference at chance. *(code private — EFREI deliverable)* |
+| 🔐 **Federated Learning Privacy System** 🔒 | Privacy-preserving multimodal FL for clinical pain recognition — local DP, AES-256-GCM/RSA-4096, 3-of-5 threshold CKKS aggregation, post-quantum hardened. Evaluated on held-out subjects and audited with membership-inference attacks. *(code private — EFREI deliverable)* |
 | 🎣 **[PhishGuard AI](https://github.com/FawziCodes/phishguard-ai)** | Phishing URL detector, 235K+ URLs, 97% accuracy, deployed on Flask/Render.com |
 | 📡 **[SFTP-Lite](https://github.com/FawziCodes/sftp-lite)** | Custom encrypted file transfer built from raw TCP sockets — TLS 1.2+, X.509 mutual auth |
 | 👓 **[Smart Glass for the Visually Impaired](https://github.com/Cynthiaiissa/smart-glasses-assistive-system)** | Real-time YOLOv8 object detection on Raspberry Pi 4 for assistive tech |
