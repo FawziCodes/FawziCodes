@@ -78,7 +78,8 @@ Currently extending it to **multimodal pain detection**, fusing facial expressio
 
 | Project | Description |
 |---|---|
-| ☁️ **[AWS Attack → Detect → Auto-Remediate](https://github.com/FawziCodes/aws-adr-lab)** | Automated cloud-security pipeline (Terraform/OpenTofu) that detonates real attacks (Stratus Red Team), detects, and auto-remediates. Fast path remediated in **2–5 s** vs. **~15 min** for GuardDuty; Lambda playbooks under least-privilege, deny-first IAM. |
+| 🛡️ **[Detection Engineering Lab](https://github.com/FawziCodes/detection-engineering-lab)** | Detection-as-code pipeline: 21 Sigma rules with KQL and SPL versions, covering 21 MITRE ATT&CK techniques on Windows, Entra ID, Microsoft 365 and AWS. Tested in GitHub Actions on 96 cases (66 from real events). [Coverage site](https://fawzicodes.github.io/detection-engineering-lab/) |
+| ☁️ **[AWS Attack → Detect → Auto-Remediate](https://github.com/FawziCodes/aws-adr-lab)** | 3 Stratus Red Team attack scenarios in a sandbox AWS account, fixed automatically with EventBridge and Lambda in **5.1–11.5 s** (median per scenario). Caught a stopped CloudTrail in **4.4 s** vs. **~15 min** for GuardDuty. Built with Terraform/OpenTofu. |
 | 🔐 **Federated Learning Privacy System** 🔒 | Privacy-preserving multimodal FL for clinical pain recognition — local DP, AES-256-GCM/RSA-4096, 3-of-5 threshold CKKS aggregation, post-quantum hardened. Evaluated on held-out subjects and audited with membership-inference attacks. *(code private — EFREI deliverable)* |
 | 🎣 **[PhishGuard AI](https://github.com/FawziCodes/phishguard-ai)** | Phishing URL detector, 235K+ URLs, 97% accuracy, deployed on Flask/Render.com |
 | 📡 **[SFTP-Lite](https://github.com/FawziCodes/sftp-lite)** | Custom encrypted file transfer built from raw TCP sockets — TLS 1.2+, X.509 mutual auth |
