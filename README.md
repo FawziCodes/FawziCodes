@@ -2,7 +2,7 @@
 
 # Hey, I'm Fawzi 👋
 
-### Computer Engineering Student · AI & Cryptography Engineering Intern · Aspiring Cloud & AI Security Engineer
+### Computer Engineering Student · Former AI & Cryptography Engineering Intern · Aspiring Cloud & AI Security Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/fawzi-rabah)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fawzirabah6@gmail.com)
@@ -15,7 +15,7 @@
 ## 🧠 About Me
 
 - 🎓 Computer Engineering student at **Beirut Arab University** — **4.0 GPA, ranked #1** in the Engineering Department
-- 🔐 Former **AI & Cryptography Engineering Intern** at **EFREI – Paris Panthéon-Assas Université**, building a privacy-preserving federated learning system for clinical pain detection
+- 🔐 Former **AI & Cryptography Engineering Intern** at **EFREI – Paris Panthéon-Assas Université** (May – Sep 2026), where I built a privacy-preserving federated learning system for clinical pain detection
 - 🚩 Ranked **Top 3% worldwide** on TryHackMe, **Top 3 in Lebanon** on the monthly leaderboard
 - ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
 - 🌐 IEEE International Member · BAU Undergraduate Student Representative
@@ -24,11 +24,11 @@
 
 ---
 
-## 🔬 What I'm Working On
+## 🔬 Research Internship at EFREI Paris (May – Sep 2026)
 
-Right now I'm engineering a **privacy-preserving federated learning system** — training a pain-detection model across simulated hospital nodes without any raw patient data ever leaving its source. The stack: differential privacy, AES-256-GCM/RSA-4096 encryption, and **3-of-5 threshold CKKS homomorphic aggregation** so the server never sees an individual hospital's update. I validate the privacy guarantees by attacking my own system with membership inference and gradient inversion attacks — testing privacy empirically, not just assuming it.
+During my internship I engineered a **privacy-preserving federated learning system** — training a pain-detection model across simulated hospital nodes without any raw patient data ever leaving its source. The stack: differential privacy, AES-256-GCM/RSA-4096 encryption, and **3-of-5 threshold CKKS homomorphic aggregation** so the server never sees an individual hospital's update. I validated the privacy guarantees by attacking my own system with membership inference and gradient inversion attacks — testing privacy empirically, not just assuming it.
 
-Currently extending it to **multimodal pain detection**, fusing facial expression, voice, and head pose signals.
+I then extended it to **multimodal pain detection**, fusing facial expression, voice, and head pose signals.
 
 > 🔒 *Note: the code for this project is private (EFREI internship deliverable) and can't be shared publicly — happy to walk through the architecture in conversation.*
 
