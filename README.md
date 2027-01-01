@@ -16,7 +16,7 @@
 
 - 🎓 Computer Engineering student at **Beirut Arab University** — **4.0 GPA, ranked #1** in the Engineering Department
 - 🔐 Former **AI & Cryptography Engineering Intern** at **EFREI – Paris Panthéon-Assas Université** (May – Sep 2026), where I built a privacy-preserving federated learning system for clinical pain detection
-- 🚩 Completed TryHackMe's **SOC Level 1** path in December 2026. Ranked **Top 2% worldwide** there, **Top 3 in Lebanon** on the monthly leaderboard
+- 🚩 Completed TryHackMe's **SOC Level 1** (December 2026) and **AI Security** (January 2027) paths. Ranked **Top 2% worldwide** there, **Top 3 in Lebanon** on the monthly leaderboard
 - ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
 - 🌐 IEEE International Member · BAU Undergraduate Student Representative
 - 🗣️ Trilingual: Arabic (native), English, Portuguese
@@ -91,6 +91,7 @@ I then extended it to **multimodal pain detection**, fusing facial expression, v
 ## 📜 Certifications
 
 - **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (2026)
+- **AI Security Learning Path** — TryHackMe, course completion (Jan 2027)
 - **SOC Level 1 Learning Path** — TryHackMe, course completion (Dec 2026)
 - **Securing AI and Advanced Topics** — Johns Hopkins University (Aug 2025)
 - **Introduction to AI for Cybersecurity** — Johns Hopkins University (Jul 2025)
